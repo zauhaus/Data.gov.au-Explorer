@@ -1,0 +1,5 @@
+{
+  "name": "Data.gov.au Explorer",
+  "description": "A simple tool to search and explore datasets from data.gov.au using keywords and wildcards.",
+  "requestFramePermissions": []
+}
